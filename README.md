@@ -1,4 +1,4 @@
-🚀 Next.js Authentication System (Email OTP + Protected Routes)
+🚀 **Next.js Authentication System (Email OTP + Protected Routes)**
 
 A production-ready authentication system built using Next.js App Router,
 MongoDB, JWT, and Email OTP verification.
@@ -8,7 +8,7 @@ verification - Login with secure HTTP-only cookies - Protected dashboard
 routes - Automatic route protection using Next.js Middleware - Resend
 OTP, logout, token validation - Clean UI with Tailwind CSS
 
-✨ Features
+✨ **Features**
 
 -   User Signup with OTP sent to email
 -   Email Verification
@@ -20,7 +20,7 @@ OTP, logout, token validation - Clean UI with Tailwind CSS
 -   Tailwind UI for forms
 
 
-🛠️ Tech Stack
+🛠️ **Tech Stack**
 
 -   Next.js 15 (App Router)
 -   TypeScript
@@ -30,7 +30,7 @@ OTP, logout, token validation - Clean UI with Tailwind CSS
 -   Middleware-based Protection
 -   TailwindCSS
 
-🔧 Environment Variables
+🔧 **Environment Variables**
 
 - MONGO_URI=your_mongo_uri_here
 - JWT_SECRET=your_secret_key_here
@@ -38,20 +38,20 @@ OTP, logout, token validation - Clean UI with Tailwind CSS
 - EMAIL_PASS=your_app_password
 - NEXT_PUBLIC_APP_URL=http://localhost:3000
 
-▶️ Run Locally
+▶️ **Run Locally**
 
 npm install npm run dev
 
 App runs at: http://localhost:3000
 
-🔐 Protected Routes
+🔐 **Protected Routes**
 
 /dashboard /dashboard/analytic /dashboard/user /dashboard/user/[id]
 
-🤝 Contributing
+🤝 **Contributing**
 
 Contributions and PRs are welcome!
 
-📜 License
+📜 **License**
 
 MIT License
