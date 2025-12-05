@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🚀 Next.js Authentication System (Email OTP + Protected Routes)
 
-## Getting Started
+A production-ready authentication system built using Next.js App Router,
+MongoDB, JWT, and Email OTP verification.
 
-First, run the development server:
+This project includes: - Signup with Name, Email, Password - Email OTP
+verification - Login with secure HTTP-only cookies - Protected dashboard
+routes - Automatic route protection using Next.js Middleware - Resend
+OTP, logout, token validation - Clean UI with Tailwind CSS
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+✨ Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+-   User Signup with OTP sent to email
+-   Email Verification
+-   Login with JWT (HttpOnly Cookie)
+-   Protected Routes → /dashboard, /dashboard/analytics, /profile
+-   Auto-redirect if unauthenticated
+-   MongoDB + Mongoose schema
+-   Nodemailer Email Sending
+-   Tailwind UI for forms
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🛠️ Tech Stack
 
-## Learn More
+-   Next.js 15 (App Router)
+-   TypeScript
+-   MongoDB + Mongoose
+-   JWT Authentication
+-   Nodemailer (OTP Emails)
+-   Middleware-based Protection
+-   TailwindCSS
 
-To learn more about Next.js, take a look at the following resources:
+🔧 Environment Variables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+MONGO_URI=your_mongo_uri_here
+JWT_SECRET=your_secret_key_here
+EMAIL_USER=your_email@example.com
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+EMAIL_PASS=your_app_password
+NEXT_PUBLIC_APP_URL=http://localhost:3000
 
-## Deploy on Vercel
+▶️ Run Locally
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+npm install npm run dev
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+App runs at: http://localhost:3000
+
+🔐 Protected Routes
+
+/dashboard /dashboard/analytic /dashboard/user /dashboard/user/[id]
+
+🤝 Contributing
+
+Contributions and PRs are welcome!
+
+📜 License
+
+MIT License
