@@ -32,12 +32,11 @@ OTP, logout, token validation - Clean UI with Tailwind CSS
 
 🔧 Environment Variables
 
-MONGO_URI=your_mongo_uri_here
-JWT_SECRET=your_secret_key_here
-EMAIL_USER=your_email@example.com
-
-EMAIL_PASS=your_app_password
-NEXT_PUBLIC_APP_URL=http://localhost:3000
+- MONGO_URI=your_mongo_uri_here
+- JWT_SECRET=your_secret_key_here
+- EMAIL_USER=your_email@example.com
+- EMAIL_PASS=your_app_password
+- NEXT_PUBLIC_APP_URL=http://localhost:3000
 
 ▶️ Run Locally
 
